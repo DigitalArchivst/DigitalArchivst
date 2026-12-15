@@ -14,8 +14,8 @@ I help family historians use AI to read records, compare evidence and explain wh
 | --- | --- |
 | Compare records or plan my next search | [Open-Genealogy](https://github.com/DigitalArchivst/Open-Genealogy#get-started-with-the-genealogical-research-assistant) · choose stable Chat if you are new |
 | Read a Hebrew gravestone | [Hebrew Headstone Helper](https://github.com/DigitalArchivst/hebrew-headstone-helper) · current and earlier prompts |
-| Teach how inheritance can vary | [Genetic Inheritance Visualizer](https://github.com/DigitalArchivst/genetic-inheritance-visualizer) · see the diagram or run the Python example |
 | Check whom to credit | [Credit Finder](https://github.com/DigitalArchivst/credit-finder) · experimental |
+| Teach how inheritance can vary | [Genetic Inheritance Visualizer](https://github.com/DigitalArchivst/genetic-inheritance-visualizer) · see the diagram or run the Python example |
 | Listen to an episode or read along | [The Family History AI Show](https://github.com/DigitalArchivst/Family-History-AI-Show-podcast) · episode 006 |
 
 ## Protect the people in your research
